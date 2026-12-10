@@ -6,12 +6,14 @@ import suptownLaunchAudience from "../assets/portfolio/suptown/launch-concert-au
 import suptownLaunchViolin from "../assets/portfolio/suptown/launch-concert-violin.jpg";
 import suptownPerformancePiano from "../assets/portfolio/suptown/performance-piano.jpg";
 import suptownStudioDoors from "../assets/portfolio/suptown/studio-doors.jpg";
-import suptownCorridorTriangle from "../assets/portfolio/suptown/corridor-triangle.jpg";
 import suptownCorridorArt from "../assets/portfolio/suptown/corridor-art.jpg";
 import suptownPracticeRooms from "../assets/portfolio/suptown/practice-rooms.jpg";
 import suptownStage from "../assets/portfolio/suptown/stage-fireplace.jpg";
 import suptownArtClass from "../assets/portfolio/suptown/art-class.jpg";
 import suptownArtProgram from "../assets/portfolio/suptown/art-program.jpg";
+import suptownBeforeAfterReception from "../assets/portfolio/suptown/before-after-reception.jpg";
+import suptownBeforeAfterStage from "../assets/portfolio/suptown/before-after-stage.jpg";
+import suptownBeforeAfterCorridor from "../assets/portfolio/suptown/before-after-corridor.jpg";
 
 // Fort Lee School of Music
 import flsmReception from "../assets/portfolio/flsm/reception.jpg";
@@ -25,7 +27,9 @@ import flsmPanorama from "../assets/portfolio/flsm/concert-panorama.jpg";
 import flsmDiMenna from "../assets/portfolio/flsm/dimenna-concert.jpg";
 import flsmGuitarOrchestra from "../assets/portfolio/flsm/guitar-orchestra.jpg";
 import flsmGuestArtist from "../assets/portfolio/flsm/guest-artist.jpg";
-import flsmSoundPlay from "../assets/portfolio/flsm/soundplay-concert.jpg";
+import flsmBeforeAfterConcertRoom from "../assets/portfolio/flsm/before-after-concert-room.jpg";
+import flsmBeforeAfterFrontDesk from "../assets/portfolio/flsm/before-after-front-desk.jpg";
+import flsmBeforeAfterHallway from "../assets/portfolio/flsm/before-after-hallway.jpg";
 import flsmMap from "../assets/music-school-map.png";
 import flsmInstrumentsMap from "../assets/music-school-instruments.png";
 
@@ -154,29 +158,56 @@ export const caseStudies: CaseStudy[] = [
     cardRatio: 4 / 3,
     chapters: [
       {
-        eyebrow: "Wayfinding",
-        title: "Color and type that carry you through the space",
-        text: "Diagonal planes of yellow and charcoal cut across walls and ceilings, and oversized numerals mark every studio door. The graphics turn a long, narrow storefront into a sequence of bright, legible rooms.",
+        eyebrow: "Build-out",
+        title: "Rebuilding the storefront",
+        text: "Construction photos from the full renovation, set beside the finished rooms: the front room and its gallery wall, the stepped stage, and the studio corridor. The yellow color blocking went up while wiring still hung from the ceiling.",
         rows: [
           {
             layout: "full",
             shots: [
               {
-                src: suptownStudioDoors,
-                alt: "Two studio doors marked with oversized black numerals 7 and 8, small yellow square windows, and a charcoal diagonal painted across the wall.",
-                caption: "Studios 7 and 8.",
-                ratio: 21 / 9,
-                position: "center 55%",
+                src: suptownBeforeAfterReception,
+                alt: "Before and after of the SUPtown front room. Before: a construction site with tools, paint cans, a tarp-covered table, and bare wiring hanging from the ceiling, the yellow color blocking already on the walls. After: a finished reception area with a wood desk, a blue bench where two people sit, track lighting, and framed posters around the SUPtown logo.",
+                caption: "The front room, mid-renovation and finished.",
               },
             ],
           },
           {
+            layout: "full",
+            shots: [
+              {
+                src: suptownBeforeAfterStage,
+                alt: "Before and after of the SUPtown stage. Before: a cluttered room with a sawhorse workbench, tools, paint buckets, and patched drywall. After: a tiled floor rising in two steps to a stage, with a long wood bench, a dark tile band with a built-in fireplace, and track lights above.",
+                caption: "The stage, mid-renovation and finished.",
+              },
+            ],
+          },
+          {
+            layout: "full",
+            shots: [
+              {
+                src: suptownBeforeAfterCorridor,
+                alt: "Before and after of the SUPtown studio corridor. Before: a narrow hallway of unfinished drywall with building materials leaning against the walls. After: the finished corridor in white with bold yellow triangles across the walls and ceiling, studio 5 at the far end, and two people standing in the hall.",
+                caption: "The studio corridor, mid-renovation and finished.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        eyebrow: "Wayfinding",
+        title: "Color and type that carry you through the space",
+        text: "Diagonal planes of yellow and charcoal cut across walls and ceilings, and oversized numerals mark every studio door. The graphics turn a long, narrow storefront into a sequence of bright, legible rooms.",
+        rows: [
+          {
             layout: "pair",
             shots: [
               {
-                src: suptownCorridorTriangle,
-                alt: "A white corridor with a large yellow triangle painted across the floor-to-ceiling wall; two people stand along the hallway.",
+                src: suptownStudioDoors,
+                alt: "Two studio doors marked with oversized black numerals 7 and 8, small yellow square windows, and a charcoal diagonal painted across the wall.",
+                caption: "Studios 7 and 8.",
                 ratio: 4 / 3,
+                position: "60% center",
               },
               {
                 src: suptownPracticeRooms,
@@ -342,6 +373,38 @@ export const caseStudies: CaseStudy[] = [
         ],
       },
       {
+        eyebrow: "Build-out",
+        title: "From open floor to finished school",
+        text: "Construction photos from the Fort Lee location, set beside the finished rooms. An open floor was framed into studios, and the identity went onto the walls: color blocking behind the logo at the front desk, oversized numerals on the studio doors, and the school's history in the hallway.",
+        rows: [
+          {
+            layout: "full",
+            shots: [
+              {
+                src: flsmBeforeAfterConcertRoom,
+                alt: "Before and after at Fort Lee School of Music. Before: an open office floor under construction, with metal wall studs, support columns, and a stepladder. After: a bright room where two musicians perform at an upright and a grand piano for an audience in rows of blue chairs.",
+                caption: "The open floor mid-construction, and a SoundPlay concert in the finished school, 2018.",
+              },
+            ],
+          },
+          {
+            layout: "pair",
+            shots: [
+              {
+                src: flsmBeforeAfterFrontDesk,
+                alt: "Before and after of the Fort Lee School of Music front desk. Before: an empty white room with tools on the floor. After: the school logo on a wall color-blocked in green and white, shelves of books and supplies, and a white desk with a red diagonal panel, decorated with red balloons and a poinsettia.",
+                caption: "The front desk, before and after.",
+              },
+              {
+                src: flsmBeforeAfterHallway,
+                alt: "Before and after of a Fort Lee School of Music hallway. Before: a bare corridor with unfinished door frames and scraps on the floor. After: blue-framed studio doors, one marked with an oversized numeral 2 and its caret, beside a panel titled Founded about the school's 2010 founding.",
+                caption: "A studio hallway, before and after.",
+              },
+            ],
+          },
+        ],
+      },
+      {
         eyebrow: "Environment",
         title: "Rooms named for scale degrees",
         text: "Every studio door carries an oversized numeral topped with a caret — the notation musicians use for scale degrees — along with its solfège syllable and the same number in Korean, Chinese, Hebrew, Spanish, and Russian. Bands of primary color frame the doors and lead students down the hall.",
@@ -397,7 +460,7 @@ export const caseStudies: CaseStudy[] = [
             ],
           },
           {
-            layout: "pair",
+            layout: "trio",
             shots: [
               {
                 src: flsmDiMenna,
@@ -411,23 +474,12 @@ export const caseStudies: CaseStudy[] = [
                 caption: "The children's classical guitar orchestra, 2018.",
                 ratio: 3 / 2,
               },
-            ],
-          },
-          {
-            layout: "pair",
-            shots: [
               {
                 src: flsmGuestArtist,
                 alt: "A classical guitarist performs in front of a studio door painted with the numeral 7, its solfège syllable 'si', and translations.",
                 caption: "Guest artist Celil Refik Kaya in concert, 2016.",
                 ratio: 3 / 2,
                 position: "center 30%",
-              },
-              {
-                src: flsmSoundPlay,
-                alt: "An audience in blue chairs watches a piano and violin performance in a studio with blue curtains and a grand piano.",
-                caption: "SoundPlay concert series, Fort Lee, 2018.",
-                ratio: 3 / 2,
               },
             ],
           },
