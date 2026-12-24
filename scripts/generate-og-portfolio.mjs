@@ -49,6 +49,14 @@ const studies = [
     image: "praxis/demo-calendar-attended.png",
     position: "top",
   },
+  {
+    slug: "medayou",
+    number: "05",
+    title: "MeDaYou",
+    label: "Consumer Product · Maps & Storytelling · AI",
+    image: "medayou/hero.jpg",
+    position: "top",
+  },
 ];
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -72,16 +80,23 @@ async function rounded(buffer, width, height, radius) {
 }
 
 async function indexCard() {
-  // Two-by-two mosaic of the four projects on the right, title on the left.
-  const tile = { w: 262, h: 262, gap: 14, radius: 14 };
+  // Two-column mosaic of the projects on the right, title on the left. Both
+  // columns share one height, so an odd count gives the left column shorter tiles.
+  const tile = { w: 262, gap: 14, radius: 14 };
+  const mosaicH = 538;
   const x0 = W - 56 - tile.w * 2 - tile.gap;
-  const y0 = (H - tile.h * 2 - tile.gap) / 2;
+  const y0 = (H - mosaicH) / 2;
   const tiles = await Promise.all(
-    studies.map(async (s, i) => ({
-      input: await rounded(await cover(s.image, tile.w, tile.h, s.position), tile.w, tile.h, tile.radius),
-      left: Math.round(x0 + (i % 2) * (tile.w + tile.gap)),
-      top: Math.round(y0 + Math.floor(i / 2) * (tile.h + tile.gap)),
-    })),
+    studies.map(async (s, i) => {
+      const col = i % 2;
+      const rows = col === 0 ? Math.ceil(studies.length / 2) : Math.floor(studies.length / 2);
+      const h = Math.floor((mosaicH - tile.gap * (rows - 1)) / rows);
+      return {
+        input: await rounded(await cover(s.image, tile.w, h, s.position), tile.w, h, tile.radius),
+        left: Math.round(x0 + col * (tile.w + tile.gap)),
+        top: Math.round(y0 + Math.floor(i / 2) * (h + tile.gap)),
+      };
+    }),
   );
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
@@ -124,7 +139,7 @@ async function studyCard(s) {
     </defs>
     <rect width="${W}" height="${H}" fill="url(#shade)"/>
     ${brand(56, 52)}
-    <text x="${W - 56}" y="79" text-anchor="end" font-family="${MONO}" font-size="15" font-weight="500" letter-spacing="1.4" fill="#e4e4ea">CASE STUDY ${s.number} / 04</text>
+    <text x="${W - 56}" y="79" text-anchor="end" font-family="${MONO}" font-size="15" font-weight="500" letter-spacing="1.4" fill="#e4e4ea">CASE STUDY ${s.number} / ${String(studies.length).padStart(2, "0")}</text>
     <g transform="translate(56, 488)">
       <rect x="0" y="-6" width="24" height="1.5" fill="#ff7a45"/>
       <text x="36" y="0" font-family="${MONO}" font-size="15" font-weight="500" letter-spacing="1.3" fill="#d6d6de">${esc(s.label.toUpperCase())}</text>

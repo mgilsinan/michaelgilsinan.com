@@ -51,7 +51,21 @@ import praxisInsights from "../assets/portfolio/praxis/demo-notes-insights.png";
 import praxisPractice from "../assets/portfolio/praxis/demo-notes-practice.png";
 import praxisPayroll from "../assets/portfolio/praxis/demo-payroll.png";
 
+// MeDaYou (App Store screenshots, fictional sample people)
+import medayouHero from "../assets/portfolio/medayou/hero.jpg";
+import medayouGlobe from "../assets/portfolio/medayou/appstore-globe.png";
+import medayouPeople from "../assets/portfolio/medayou/appstore-people.png";
+import medayouChapters from "../assets/portfolio/medayou/appstore-chapters.png";
+import medayouTrip from "../assets/portfolio/medayou/appstore-trip.png";
+import medayouFrontDoor from "../assets/portfolio/medayou/appstore-front-door.png";
+import medayouWhoWasThere from "../assets/portfolio/medayou/appstore-who-was-there.png";
+import medayouRoadTrip from "../assets/portfolio/medayou/appstore-road-trip.png";
+import medayouWords from "../assets/portfolio/medayou/appstore-words.png";
+import medayouShare from "../assets/portfolio/medayou/appstore-share.png";
+import medayouIcon from "../assets/portfolio/medayou/app-icon.png";
+
 export const STACK_URL = "https://apps.apple.com/us/app/st-ck/id6768111057";
+export const MEDAYOU_URL = "https://apps.apple.com/us/app/medayou/id6835277869";
 
 export interface Shot {
   src: ImageMetadata;
@@ -754,6 +768,159 @@ export const caseStudies: CaseStudy[] = [
     links: [{ href: "https://www.praxisstack.com/", label: "praxisstack.com" }],
     note: "Screens are from Praxis Stack's public demo, which uses a fictional sample studio. No real student, family, or staff data appears on this page.",
     ogImage: "/og/portfolio-praxis-stack.jpg",
+  },
+  {
+    slug: "medayou",
+    number: "05",
+    title: "MeDaYou",
+    categories: ["Consumer Product Design", "Maps & Storytelling", "Applied AI"],
+    when: "iOS · Live",
+    tagline: "Your life on a globe: the homes, trips, and people that made you, played back as one story.",
+    summary:
+      "A consumer iPhone app that maps the people and places in a life onto a 3D globe, then plays them back as a flight from home to home and trip to trip. Independently designed, built, and launched on the App Store.",
+    description:
+      "MeDaYou: an iPhone app that puts the homes, trips, and people of a life on a 3D globe and plays them back as a story, independently designed, built, and published by Michael Gilsinan.",
+    facts: [
+      { label: "Role", value: "Solo creator" },
+      { label: "Platform", value: "iOS, iPhone" },
+      { label: "Built with", value: "SwiftUI, MapKit, Supabase" },
+      { label: "Status", value: "Live on the App Store" },
+    ],
+    overview: [
+      "MeDaYou starts from a simple idea: a life is made of people and places. Choose the people who matter, add the homes you've lived in and the trips you've taken, then press Play and fly through your own story.",
+      "The design problem was making something so personal easy to take in. A globe gives the whole picture at a glance, a timeline gives it order, and each chapter opens onto the details: an address, a memory, and who was there.",
+    ],
+    role: [
+      "Conceived the product and owned it end to end: UX, interface design, development, and App Store release",
+      "Built natively in SwiftUI with MapKit for the globe, flights, and street-level views, on a Supabase backend",
+      "Created an AI feature that writes a short story or a growing novel from someone's own homes, trips, and people",
+      "Designed for privacy: a story is visible only to its owner until they choose to share it",
+    ],
+    outcomes: [
+      { value: "Live", label: "On the App Store for iPhone" },
+      { value: "Private", label: "Only you see your story until you share it" },
+      { value: "1", label: "Person, from concept to launch" },
+    ],
+    hero: {
+      src: medayouHero,
+      alt: "Five MeDaYou App Store screenshots in a row on a warm dark background: story chapters, a flight to a front door, the globe, sharing a journey, and a written story.",
+      caption: "App Store screenshots.",
+    },
+    cardRatio: 2,
+    chapters: [
+      {
+        eyebrow: "The globe",
+        title: "Your world, seen from above",
+        text: "The app opens on a 3D globe instead of a list. Homes and trips glow and connect with arcs, and every city where you know someone shows a familiar face. Press Play and the camera flies through your story, place by place.",
+        rows: [
+          {
+            layout: "phones",
+            shots: [
+              {
+                src: medayouGlobe,
+                alt: "MeDaYou globe at the end of a played story: glowing arcs join homes and trips across a night map, above a card reading 'That's your story so far' with 2 homes, 3 trips, and 4 countries.",
+                caption: "Play your life on a globe.",
+              },
+              {
+                src: medayouPeople,
+                alt: "MeDaYou globe showing portraits of people in the cities where they live, joined to home by dotted lines, with a count of 26 people in 16 cities and an upcoming Mexico City trip.",
+                caption: "Your people, where they live.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        eyebrow: "Your story",
+        title: "A life in chapters",
+        text: "Homes and trips sit together on one timeline, so a move and a week away read as parts of the same story. Each chapter holds its dates, places, people, and memories, and a trip can be played on its own.",
+        rows: [
+          {
+            layout: "phones",
+            shots: [
+              {
+                src: medayouChapters,
+                alt: "MeDaYou story timeline with six chapters, including homes in New York and San Francisco and a trip to London, each with a map picture and the people who were there.",
+                caption: "Homes and trips on one timeline.",
+              },
+              {
+                src: medayouTrip,
+                alt: "MeDaYou trip page for Barcelona in May 2016, with a 'Play this trip' button, two numbered places with a memory, and the people who came.",
+                caption: "A trip, with its places and people.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        eyebrow: "Memory",
+        title: "Back to every front door",
+        text: "Playing a home flies down to its block, with a street-level photo and the people who belonged to that time. The chapter page then lists who was there and who still lives nearby, turning a memory into a reason to get in touch.",
+        rows: [
+          {
+            layout: "phones",
+            shots: [
+              {
+                src: medayouFrontDoor,
+                alt: "MeDaYou flying over Washington Square North in New York, with an inset photo of a brick townhouse's front door, the names Sofia, Jordan, and Marcus, and a memory of the Fourth of July.",
+                caption: "From the globe down to the front door.",
+              },
+              {
+                src: medayouWhoWasThere,
+                alt: "MeDaYou chapter page for a New York home from 2005 to 2008, with 'Play from here' and Look Around buttons above a list of three people who were there and still live in New York.",
+                caption: "Who was there, and where they are now.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        eyebrow: "On the road",
+        title: "See who's on your way",
+        text: "Plan a drive and MeDaYou shows which of your people live along the route and how long each detour takes, so a stop is one tap away.",
+        rows: [
+          {
+            layout: "phones",
+            shots: [
+              {
+                src: medayouRoadTrip,
+                alt: "MeDaYou road trip from New York to Washington: a map of the route with portraits along it, and a list of three people on the way with detour times and 'Add stop' buttons.",
+                caption: "People along the route, with detour times.",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        eyebrow: "Writing and sharing",
+        title: "Told your way",
+        text: "An AI feature turns homes, trips, and people into a short story or a novel that grows. The journey can also become a video, and the person sharing decides whether the people in it appear.",
+        rows: [
+          {
+            layout: "phones",
+            shots: [
+              {
+                src: medayouWords,
+                alt: "A story written by MeDaYou titled 'The Long Way Home', which begins 'I have always measured my life in addresses.'",
+                caption: "A life, put into words.",
+              },
+              {
+                src: medayouShare,
+                alt: "MeDaYou share screen previewing a video of a journey over New York, with buttons to save it to Photos or share it.",
+                caption: "The whole journey as a video.",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+    links: [
+      { href: MEDAYOU_URL, label: "View on the App Store" },
+      { href: "https://medayou.app", label: "medayou.app" },
+    ],
+    note: "Screens are the app's App Store screenshots, which use a fictional sample network.",
+    badge: { src: medayouIcon, alt: "The MeDaYou app icon." },
+    ogImage: "/og/portfolio-medayou.jpg",
   },
 ];
 
