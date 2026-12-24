@@ -16,6 +16,7 @@ import suptownBeforeAfterStage from "../assets/portfolio/suptown/before-after-st
 import suptownBeforeAfterCorridor from "../assets/portfolio/suptown/before-after-corridor.jpg";
 
 // Fort Lee School of Music
+import flsmRecitalAudience from "../assets/portfolio/flsm/recital-audience.jpg";
 import flsmReception from "../assets/portfolio/flsm/reception.jpg";
 import flsmLogo from "../assets/portfolio/flsm/logo.jpg";
 import flsmStreetFestival from "../assets/portfolio/flsm/street-festival.jpg";
@@ -165,11 +166,11 @@ export const caseStudies: CaseStudy[] = [
       { value: "3 in 1", label: "Classrooms, stage, and gallery in one venue" },
     ],
     hero: {
-      src: suptownGalleryWall,
-      alt: "The SUPtown Music & Arts front room: a white gallery wall with the SUPtown logo, framed Art and Music posters, track lighting, and bold yellow diagonal color blocks above a lounge seating area.",
-      caption: "The front room: gallery, lounge, and concert venue.",
+      src: suptownLaunchAudience,
+      alt: "A full audience of families and students seated in rows in the SUPtown gallery, framed posters and the SUPtown logo on the wall behind them.",
+      caption: "A full house for the launch concert.",
     },
-    cardRatio: 4 / 3,
+    cardRatio: 3 / 2,
     chapters: [
       {
         eyebrow: "Build-out",
@@ -238,6 +239,16 @@ export const caseStudies: CaseStudy[] = [
         text: "The front room works as a gallery most days and a concert hall on performance nights. A raised, stepped platform with a built-in modern fireplace gives recitals an intimate setting and doubles as seating.",
         rows: [
           {
+            layout: "full",
+            shots: [
+              {
+                src: suptownGalleryWall,
+                alt: "The SUPtown Music & Arts front room: a white gallery wall with the SUPtown logo, framed Art and Music posters, track lighting, and bold yellow diagonal color blocks above a lounge seating area.",
+                caption: "The front room: gallery, lounge, and concert venue.",
+              },
+            ],
+          },
+          {
             layout: "wide-left",
             shots: [
               {
@@ -261,19 +272,14 @@ export const caseStudies: CaseStudy[] = [
         text: "SUPtown opened to the public with a concert in December 2019, with Fort Lee School of Music students performing in the new space. The inaugural semester began the following month.",
         rows: [
           {
-            layout: "wide-right",
+            layout: "full",
             shots: [
               {
                 src: suptownLaunchViolin,
                 alt: "A violinist and a young student in a red sweater perform side by side in front of a full room, with the SUPtown logo on the wall behind the audience.",
                 caption: "A violin duet at the opening concert.",
-                ratio: 4 / 5,
-                position: "30% center",
-              },
-              {
-                src: suptownLaunchAudience,
-                alt: "A full audience of families and students seated in rows in the SUPtown gallery, framed posters and the SUPtown logo on the wall behind them.",
-                caption: "A full house for the launch concert.",
+                ratio: 16 / 9,
+                position: "center 80%",
               },
             ],
           },
@@ -354,13 +360,11 @@ export const caseStudies: CaseStudy[] = [
     ],
     outcomesLabel: "Outcomes",
     hero: {
-      src: flsmReception,
-      alt: "The Fort Lee School of Music front desk: a white-and-red desk beneath the school logo, green and white color-blocked walls, and a door marked with an oversized numeral 1, its caret, and translations.",
-      caption: "Reception and Studio 1, Fort Lee.",
-      ratio: 16 / 10,
-      position: "center 58%",
+      src: flsmRecitalAudience,
+      alt: "A packed hall at a Fort Lee School of Music recital: well over a hundred students and family members in rows of folding chairs, many smiling at the camera, with microphone stands at right.",
+      caption: "A full house for a student recital, 2018.",
     },
-    cardRatio: 4 / 3,
+    cardRatio: 16 / 9,
     chapters: [
       {
         eyebrow: "Identity",
@@ -423,6 +427,18 @@ export const caseStudies: CaseStudy[] = [
         title: "Rooms named for scale degrees",
         text: "Every studio door carries an oversized numeral topped with a caret — the notation musicians use for scale degrees — along with its solfège syllable and the same number in Korean, Chinese, Hebrew, Spanish, and Russian. Bands of primary color frame the doors and lead students down the hall.",
         rows: [
+          {
+            layout: "full",
+            shots: [
+              {
+                src: flsmReception,
+                alt: "The Fort Lee School of Music front desk: a white-and-red desk beneath the school logo, green and white color-blocked walls, and a door marked with an oversized numeral 1, its caret, and translations.",
+                caption: "Reception and Studio 1, Fort Lee.",
+                ratio: 16 / 10,
+                position: "center 58%",
+              },
+            ],
+          },
           {
             layout: "pair",
             shots: [
