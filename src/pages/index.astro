@@ -12,9 +12,13 @@ import stackCoach from "../assets/stack-coach.png";
 import stackPlan from "../assets/stack-plan.png";
 import praxisCalendar from "../assets/portfolio/praxis/demo-calendar-attended.png";
 import praxisInsights from "../assets/portfolio/praxis/demo-notes-insights.png";
+import medayouGlobe from "../assets/portfolio/medayou/appstore-globe.png";
+import medayouFrontDoor from "../assets/portfolio/medayou/appstore-front-door.png";
+import medayouChapters from "../assets/portfolio/medayou/appstore-chapters.png";
 
 const LINKEDIN = "https://www.linkedin.com/in/michaelgilsinan";
 const STACK_URL = "https://apps.apple.com/us/app/st-ck/id6768111057";
+const MEDAYOU_URL = "https://apps.apple.com/us/app/medayou/id6835277869";
 
 const projects = [
   {
@@ -80,6 +84,21 @@ const projects = [
       { src: stackPlan, alt: "Stack app — workout plan screen with a body map and per-day muscle checklist." },
       { src: stackCoach, alt: "Stack app — the built-in aiCoach answering a training question about rest between sets." },
       { src: stackVolume, alt: "Stack app — weekly volume trend for bench press with an expanded per-set history." },
+    ],
+  },
+  {
+    label: "Consumer app · iOS",
+    title: "MeDaYou",
+    text: "An iPhone app that puts the people and places in your life on a 3D globe. Add the homes you’ve lived in, the trips you’ve taken, and who was there, then press Play and fly through your own story. An AI feature can turn it into a short story or a novel that grows, and only you see your story until you choose to share it. I designed and built it independently and launched it on the App Store.",
+    meta: ["Solo designer & developer", "SwiftUI", "MapKit", "Supabase", "Applied AI"],
+    links: [
+      { href: MEDAYOU_URL, label: "View on App Store" },
+      { href: "https://medayou.app", label: "medayou.app" },
+    ],
+    gallery: [
+      { src: medayouGlobe, alt: "MeDaYou — a night globe with glowing arcs joining homes and trips, under the headline 'The people and places that made you.'" },
+      { src: medayouFrontDoor, alt: "MeDaYou — flying over a New York block with a street-level photo of a front door, under the headline 'Go back to every front door.'" },
+      { src: medayouChapters, alt: "MeDaYou — a timeline of homes and trips, under the headline 'Your life, in chapters.'" },
     ],
   },
 ];
@@ -156,7 +175,7 @@ const background = [
         <div class="section-head" data-reveal>
           <div>
             <p class="mono eyebrow">Work</p>
-            <h2 id="work-title" class="headline">Four things worth pointing at.</h2>
+            <h2 id="work-title" class="headline">Five things worth pointing at.</h2>
           </div>
           <p class="section-index">01 / 03</p>
         </div>
